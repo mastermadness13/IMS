@@ -1,0 +1,28 @@
+{
+  "include": [
+    "app",
+    "tests",
+    "migrations",
+    "tools",
+    "desktop_launcher.py",
+    "run.py",
+    "config.py"
+  ],
+  "exclude": [
+    "build",
+    "dist",
+    ".venv",
+    ".tmp",
+    "instance",
+    "backups",
+    "references",
+    "plans/acceptance/obsolete",
+    "**/__pycache__",
+    "**/* (2).*"
+  ],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": "none",
+  "reportUnusedImport": "warning"
+}
